@@ -1,5 +1,4 @@
 import React from "react";
-
 function ProfileCard() {
 const student={
     name:"yogesh",

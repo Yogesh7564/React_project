@@ -1,10 +1,13 @@
 import React from "react";
-import Hotel from "./Project/Hotel";
+import DigitalClock from "./Module8/DigitalClock";
+import ScientificCalculator from "./Module8/ScientificCalculator";
+
 
 function App() {
   return (
     <div>
-      <Hotel />
+      <DigitalClock />
+      <ScientificCalculator />
     </div>
   );
 }
